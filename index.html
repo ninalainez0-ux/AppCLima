@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App del clima</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center title">El clima en:</h1>
+        <form class="search-loaction">
+            <input type="text" name="city" placeholder="¿El clima en...?" autocomplete="off"
+                   class="form-control text-muted form-rounded p-4 shadow-sm"/>
+        </form>
+
+        <div class="card rounded my-3 shadow-lg back-card d-none">
+            <div class="card-top text-center">
+                <div class="city-name my-3">
+                    <p>Honduras</p>
+                </div>
+                <img src="img/day_image.svg" alt="" class="card-img-top time" />
+            </div>
+
+            <div class="card-body">
+                </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/request.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

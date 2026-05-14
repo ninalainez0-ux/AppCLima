@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100;400;700&display=swap');
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background: #e0e0e0;
+    color: #707070;
+}
+
+.container {
+    max-width: 400px; /* Mantiene el ancho original */
+}
+
+.title {
+    font-weight: 700;
+    font-size: 50px;
+}
+
+.form-rounded {
+    border-radius: 2em;
+}
+
+.back-card {
+    border-radius: 40px !important;
+    overflow: hidden;
+    height: auto !important; /* Permite que la tarjeta se estire */
+}
+
+.city-name {
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.text-capitalize {
+    text-transform: capitalize;
+}
+
+/* Ajuste para que la imagen de fondo de la tarjeta se vea bien */
+.card-img-top.time {
+    width: 100%;
+    height: auto;
+    display: block;
+}
